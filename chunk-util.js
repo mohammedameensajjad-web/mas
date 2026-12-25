@@ -1,0 +1,1 @@
+var n=(o,e=document)=>e.querySelector(o),r=(o,e=document)=>[...e.querySelectorAll(o)],c=(o,e=0,t=1)=>Math.min(t,Math.max(e,o)),l=(o,e,t)=>o+(e-o)*t,m=(o,e,t)=>c((o-e)/(t-e)),u=o=>o*o*(3-2*o),p=o=>1-Math.pow(1-o,4),s=document.documentElement;export{n as a,r as b,c,l as d,m as e,u as f,p as g,s as h};
