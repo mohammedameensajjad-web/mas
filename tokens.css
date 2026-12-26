@@ -23,7 +23,7 @@
   --t:200ms; --ease:cubic-bezier(.2,.7,.1,1); --tap:48px;
 }
 /* each project keeps its own ground and accent; type stays the same, its name is drawn in its own lettering */
-.t1{--bg:#050505;--panel:#141416;--on:#fff;--on-dim:#a8a8ae;--acc:#ffc300;--off:#333337;--body:#050505}
+.t1{--bg:#0e0c0a;--panel:#1a1612;--on:#f7f3ec;--on-dim:#a39886;--acc:#f5a81c;--off:#39332a;--body:#0e0c0a}
 .t2{--bg:#0c0c0e;--panel:#1a1a1d;--on:#fff;--on-dim:#a8a8ae;--acc:#ffb000;--off:#3d3d42;--body:#0c0c0e}
 .t3{--bg:#062a1b;--panel:#08432b;--on:#f5f6f2;--on-dim:#b4cfbf;--acc:#fce7a6;--off:#1f6142;--body:#062a1b}
 .t4{--bg:#0e0c0a;--panel:#f9f6ef;--on:#131311;--on-dim:#5f574a;--acc:#7a5f1f;--off:#ddd3bf;--body:#0e0c0a}
