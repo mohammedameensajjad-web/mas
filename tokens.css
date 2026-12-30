@@ -1,6 +1,6 @@
 /* MAS design tokens. Every visual value on the site comes from here; components never invent their own.
    60% neutral (black, ink, paper) / 30% surfaces and the project's own ground / 10% gold. */
-:root{
+:root{--fs-first:clamp(39px,6vw,104px);--cmg-bg:#1a1612;--cmg-panel:#2a2219;--cmg-on:#f9f6ef;--cmg-dim:#b5a98f;--cmg-acc:#c89c3b;--arch-bg:#1a1a1d;--arch-panel:#26262b;--bw-bg:#101b40;--bw-panel:#182658;
   /* colour: neutral */
   --black:#000; --ink:#f5f5f7; --dim:#a8a8ae; --surface:#161618; --surface-2:#242428; --paper:#f5f5f7; --paper-ink:#000; --paper-dim:#5c5c62;
   /* colour: the sample letter */
