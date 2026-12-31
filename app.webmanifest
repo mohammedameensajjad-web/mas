@@ -2,14 +2,14 @@
  "id": "/mas/",
  "name": "MAS Business Solutions",
  "short_name": "MAS",
- "description": "أنظمة التشغيل الذكي للأعمال: أرشفة، ومنصات، ومواقع.",
+ "description": "شركةٌ ذكية تدخلها من بابها.",
  "lang": "ar",
  "dir": "rtl",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
- "background_color": "#000000",
- "theme_color": "#000000",
+ "background_color": "#090706",
+ "theme_color": "#090706",
  "icons": [
   {
    "src": "img/app-192.png?v=2",
@@ -30,8 +30,8 @@
  ],
  "shortcuts": [
   {
-   "name": "المشاريع",
-   "url": "./projects.html"
+   "name": "اطلب",
+   "url": "./index.html#order"
   }
  ]
 }
