@@ -2,7 +2,7 @@
  "id": "/mas/",
  "name": "MAS Business Solutions",
  "short_name": "MAS",
- "description": "شركةٌ ذكية تدخلها من بابها.",
+ "description": "شركة ذكية تدخلها من بابها.",
  "lang": "ar",
  "dir": "rtl",
  "start_url": "./index.html",
