@@ -1,0 +1,7 @@
+// the clock of the offers page: when a moment of the day comes into view, the time moves on to it
+(() => { const b = document.querySelector(".ck b"), s = document.querySelector(".ck span"), still = matchMedia("(prefers-reduced-motion:reduce)").matches, pm = p => p === "صباحاً" ? 0 : p === "ليلاً" ? 24 : 12; let now = 660, id = 0;
+  const show = m => { const h = Math.floor(m / 60) % 12 || 12; b.textContent = h + ":" + String(Math.floor(m % 60)).padStart(2, "0"); };
+  const io = new IntersectionObserver(E => E.forEach(e => { if (!e.isIntersecting) return; const { t, part } = e.target.dataset; cancelAnimationFrame(id); s.textContent = part; if (!t) { b.textContent = ""; return; } const [h, m] = t.split(":").map(Number), to = (h % 12 + pm(part)) * 60 + m, from = now, t0 = performance.now(); if (still) { now = to; return show(to); } const step = n => { const k = Math.min(1, (n - t0) / 900), v = from + (to - from) * (1 - (1 - k) ** 3); now = v; show(v); if (k < 1) id = requestAnimationFrame(step); }; id = requestAnimationFrame(step); }), { rootMargin: "-45% 0px -50% 0px" });
+  document.querySelectorAll(".m").forEach(x => io.observe(x));
+  // on a phone the clock never covers the words
+  const ck = document.querySelector(".ck"), tx = new Set(), un = new IntersectionObserver(E => { E.forEach(e => tx[e.isIntersecting ? "add" : "delete"](e.target)); ck.classList.toggle("off", tx.size > 0); }, { rootMargin: "0px 0px -90% 0px" }); document.querySelectorAll(".tx,.sure").forEach(x => un.observe(x)); })();
